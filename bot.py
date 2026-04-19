@@ -116,7 +116,7 @@ def _cb(action: str, **extra) -> str:
 
 
 def main_menu_kb() -> str:
-    kb = Keyboard(one_time=False, inline=False, resize_keyboard=True)
+    kb = Keyboard(one_time=False, inline=False)
     kb.add(Text("💊 Мои лекарства"), color=KeyboardButtonColor.PRIMARY)
     kb.add(Text("➕ Добавить лекарство"), color=KeyboardButtonColor.POSITIVE)
     kb.row()
